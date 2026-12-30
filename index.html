@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Nina Gómez, CV</title>
+<meta name="description" content="Nina Gómez, Marketing Manager en Barcelona. Estrategia digital, SEO, datos e IA aplicada al marketing.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400..600&family=Instrument+Serif:ital@1&display=swap">
+<style>
+:root{--bg:#101010;--pan:#191818;--pan2:#211f1f;--wine:#3a1a28;--ink:#f1f0ec;--soft:#b9b5ae;--line:rgba(241,240,236,.18);--sand:#e08a66;--s:"DM Sans",Arial,sans-serif;--i:"Instrument Serif",Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);color-scheme:dark;font:400 16.5px/1.6 var(--s);overflow-x:clip}
+h1,h2,h3,p{margin:0;font-weight:400}
+h1{font-size:clamp(76px,14.2vw,184px);line-height:.86;letter-spacing:-.07em;font-weight:560}
+h2{font-size:clamp(36px,5.4vw,68px);line-height:1.02;letter-spacing:-.05em}
+h3{font-size:22px;line-height:1.2;letter-spacing:-.025em;font-weight:500}
+em{font-family:var(--i);font-style:italic;font-weight:400;letter-spacing:-.03em}
+.band{padding:clamp(56px,8.5vw,124px) max(4vw,16px)}.in{max-width:1240px;margin:auto}
+button,.btn{font:400 16px var(--s);min-height:46px;border:0;background:none;color:var(--ink);cursor:pointer}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:0 24px;border:1px solid var(--line);border-radius:30px;text-decoration:none;transition:background .25s,color .25s}.btn:hover{background:var(--ink);color:var(--bg)}
+:focus-visible{outline:2px solid var(--sand);outline-offset:3px}
+nav.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.top .in{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px;min-height:68px;padding:0 max(4vw,16px);max-width:calc(1240px + 8vw)}
+nav.top a{color:var(--ink);text-decoration:none}
+nav .logo{font-weight:560;font-size:19px;letter-spacing:-.04em;padding:10px 0;justify-self:start}
+nav .links{display:flex;gap:4px}nav .links a{font-size:15px;padding:12px;position:relative}
+nav .links a::after{content:"";position:absolute;left:12px;right:12px;bottom:9px;height:1px;background:var(--sand);transform:scaleX(0);transform-origin:left;transition:transform .3s}nav .links a:hover::after{transform:scaleX(1)}
+nav .btn{justify-self:end;min-height:44px;padding:0 20px;font-size:15px}
+#menu{display:none;justify-self:end;padding:0}
+#hola{padding-block:clamp(28px,4vw,56px)}
+#hola .in{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:28px 48px;align-items:end}
+#hola h1{position:relative;z-index:1;margin-right:-1.1em;pointer-events:none}#hola h1 span,#hola h1 em{display:block}#hola h1 em{font-size:1.08em;line-height:.84;color:var(--sand)}
+#hola .rol{font-size:clamp(20px,2.2vw,26px);letter-spacing:-.03em;margin-top:clamp(30px,4vw,54px)}
+#hola .txt{max-width:46ch;color:var(--soft);font-size:17.5px;margin:12px 0 26px}
+#foto{aspect-ratio:1/1.3;overflow:hidden}
+#foto img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+#formacion{background:var(--bg);border-top:1px solid var(--line)}#formacion .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:28px 60px}#formacion .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 28px}#formacion article{border-top:1px solid var(--line);padding-top:16px}#formacion p{color:var(--soft);margin-top:6px}
+#camino{background:var(--pan)}
+#via{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-bottom:1px solid var(--line);margin-top:clamp(32px,4.5vw,60px)}
+#via svg{display:none}
+#via button{text-align:left;padding:0 0 14px;color:var(--soft);font-size:clamp(15px,1.8vw,21px);letter-spacing:-.03em;border-bottom:3px solid transparent;margin-bottom:-2px;transition:color .25s,border-color .25s}
+#via button:hover{color:var(--ink)}#via button[aria-pressed=true]{color:var(--ink);border-color:var(--sand)}
+#paso{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr) auto;gap:14px 40px;align-items:start;padding-top:32px;min-height:230px}
+#paso b{font:400 clamp(72px,11vw,148px)/.8 var(--i);font-style:italic;letter-spacing:-.04em;color:var(--sand)}
+#paso h3{font-size:clamp(24px,2.8vw,34px);letter-spacing:-.04em}#paso .c{display:block;margin-top:6px}#paso .t p{color:var(--soft);margin-top:16px;max-width:56ch;font-size:17.5px}
+#paso .f{display:flex;gap:8px}#paso .f button{width:46px;border:1px solid var(--line);border-radius:50%;transition:background .25s,color .25s}#paso .f button:hover{background:var(--ink);color:var(--bg)}
+#hoy{background:var(--pan2)}
+#hoy .n{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px;margin-top:clamp(32px,4.5vw,56px)}#hoy .n b{display:block;font:italic 400 clamp(84px,11vw,148px)/.9 var(--i);color:var(--sand);margin-bottom:12px}#hoy .n p{max-width:30ch}
+#hoy .d{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin-top:clamp(36px,5vw,64px)}#hoy article{border-top:1px solid var(--line);padding-top:18px}#hoy h3{font-size:19px}#hoy article p{color:var(--soft);margin-top:8px;font-size:15.5px}
+#logros{background:var(--bg)}
+#logros .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 32px;margin-top:clamp(34px,5vw,64px)}
+#logros article{border-top:1px solid var(--line);padding-top:20px}
+#logros b{display:block;font-weight:450;font-size:clamp(42px,4.3vw,56px);line-height:1;letter-spacing:-.06em;margin-bottom:22px;white-space:nowrap}
+#logros h3{font-size:18px}#logros p{font-size:15.5px;margin-top:8px;color:var(--soft)}
+#hago{background:var(--pan2)}
+#hago .g{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px 72px;margin-top:clamp(32px,4.5vw,56px)}
+#tabs{display:grid}
+#tabs button{text-align:left;padding:0;font-size:clamp(21px,2.5vw,30px);line-height:1.15;letter-spacing:-.04em;min-height:66px;border-bottom:1px solid var(--line);color:#a39f98;transition:padding .3s,color .25s}
+#tabs button:hover{color:var(--ink);padding-left:10px}#tabs button[aria-pressed=true]{color:var(--ink);padding-left:20px;border-color:var(--sand)}
+#caja{display:flex;flex-direction:column;justify-content:space-between;gap:24px;border-left:1px solid var(--line);padding-left:clamp(20px,3.5vw,48px)}
+#caja h3{display:none}#caja p{font-size:clamp(20px,2.2vw,27px);line-height:1.35;letter-spacing:-.025em}
+#caja div{display:flex;flex-wrap:wrap;gap:8px}#caja span{border:1px solid var(--line);border-radius:20px;padding:5px 15px;font-size:15px}
+#idiomas .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:28px 60px;align-items:start}
+#idiomas dl{margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 28px}#idiomas dl div{border-top:1px solid var(--line);padding-top:16px}#idiomas dt{font-size:21px;font-weight:500;letter-spacing:-.025em}#idiomas dd{margin:4px 0 0;color:var(--soft)}
+#libro{background:var(--wine)}
+#libro .in{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px 72px;align-items:end}
+#libro h2{font:italic 400 clamp(52px,9vw,116px)/.9 var(--i);letter-spacing:-.03em}#libro .et{margin-bottom:20px}#libro p{color:#e3d6d4}#libro .btn{margin-top:24px}
+#yo .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 40px;margin-top:clamp(32px,4.5vw,56px)}
+#yo article{border-top:1px solid var(--line);padding-top:20px}#yo article p{margin-top:10px;color:var(--soft)}
+#contacto{background:var(--pan)}#contacto a.mail{display:inline-block;color:var(--ink);font-size:clamp(27px,6vw,82px);line-height:1.1;letter-spacing:-.055em;text-decoration:none;margin-top:22px;border-bottom:1px solid var(--line);transition:border-color .25s,color .25s}#contacto a.mail:hover{color:var(--sand);border-color:var(--sand)}#contacto p{margin-top:26px;color:var(--soft)}
+@media(max-width:1000px){#logros .g,#hoy .d{grid-template-columns:repeat(2,minmax(0,1fr))}
+nav.top .in{grid-template-columns:1fr auto}#menu{display:block}nav .btn{display:none}nav .links{display:none;grid-column:1/-1;flex-direction:column;padding:4px 0 22px}nav.ab .links{display:flex}nav .links a{font-size:27px;letter-spacing:-.04em;padding:8px 0}nav .links a::after{display:none}}
+@media(max-width:700px){#hola .in{grid-template-columns:minmax(0,1fr)}#foto{grid-row:1;aspect-ratio:1/1.08}#hola h1{margin:-.62em 0 0;}#hago .g,#libro .in,#yo .g,#idiomas .in,#formacion .in,#formacion .g{grid-template-columns:minmax(0,1fr)}#idiomas dl{grid-template-columns:repeat(2,minmax(0,1fr))}#caja{border-left:0;padding:0;min-height:200px;justify-content:flex-start}#tabs button{min-height:54px}#paso{grid-template-columns:minmax(0,1fr) auto}#paso .t{grid-column:1/-1;grid-row:2}#logros b{margin-bottom:18px}}
+@media(max-width:560px){#logros .g,#hoy .d,#hoy .n{grid-template-columns:minmax(0,1fr)}#hoy .n p{display:grid;grid-template-columns:104px minmax(0,1fr);align-items:center;max-width:none}#hoy .n b{margin:0;font-size:80px}}
+#foto{max-width:360px;width:100%;justify-self:end}
+#hola .in{align-items:center}#hola h1{font-size:clamp(68px,10.5vw,136px);margin-right:0}#hola .txt{font-size:clamp(18px,1.8vw,21px);max-width:34ch;color:var(--ink)}
+.ac{display:flex;flex-wrap:wrap;gap:12px}.lleno{background:var(--sand);color:#1a0f0a;border-color:var(--sand);font-weight:500}[hidden]{display:none!important}#aviso{color:var(--soft);margin-top:12px}
+.oc{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.band{padding-block:clamp(48px,7vw,96px)}h2{font-size:clamp(32px,4.2vw,52px)}
+#hoy,#camino,#logros,#hago,#formacion,#idiomas,#yo{background:var(--bg);border-top:1px solid var(--line)}#idiomas{border:0;padding-top:0}
+#hoy{padding-block:clamp(36px,4.5vw,60px)}#hoy .n{grid-template-columns:repeat(4,minmax(0,1fr));margin:0}#hoy .n b{font:500 clamp(48px,5.4vw,72px)/1 var(--s);letter-spacing:-.06em;white-space:nowrap}#hoy .n p{color:var(--soft)}
+#paso b{font:500 clamp(56px,7.5vw,104px)/.9 var(--s);letter-spacing:-.07em}
+#hago .g{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}#hago article{background:var(--pan);border-radius:6px;padding:22px}#hago article p{margin:8px 0 14px;color:var(--soft);font-size:15.5px}#hago small{font-size:14.5px}
+#logros b{color:var(--sand)}#logros h3{font-size:20px;margin-bottom:14px}#logros strong{color:var(--ink);font-weight:500}
+#yo .g{grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 28px}#yo a{color:var(--sand)}#yo article p{font-size:15.5px}
+#logros .rev{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);font-size:17px;max-width:none}#logros .rev a{color:var(--sand);display:inline-block;padding:4px 0}
+@media(max-width:1000px){#hago .g,#yo .g,#hoy .n{grid-template-columns:repeat(2,minmax(0,1fr))}#logros .g{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){#foto{max-width:none;aspect-ratio:1/.95}#hola h1{margin:0}#hago .g,#yo .g{grid-template-columns:minmax(0,1fr)}#hoy .n p{display:block}#hoy .n b{font-size:46px;margin-bottom:8px}}
+h1,h3,nav .logo,.lleno,#idiomas dt,#logros strong{font-weight:400}
+h2{font:italic 400 clamp(44px,5.6vw,72px)/1 var(--i);letter-spacing:-.025em}
+#hola .rol{font-size:clamp(17px,1.5vw,20px);letter-spacing:-.015em;color:var(--soft)}
+#hola .frase{font:italic 400 clamp(32px,3.9vw,50px)/1.08 var(--i);letter-spacing:-.02em;max-width:15em;margin:14px 0 30px}
+#hoy .n b,#logros b,#paso b{font-family:var(--i);font-style:italic;font-weight:400;letter-spacing:-.03em}
+#hoy .n b{font-size:clamp(58px,6.4vw,86px)}#logros b{font-size:clamp(54px,5.4vw,72px)}#paso b{font-size:clamp(72px,9.5vw,128px)}
+#contacto a.mail{font-size:clamp(25px,4.6vw,58px);letter-spacing:-.045em}
+@media(max-width:700px){#hoy .n b{font-size:56px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav class="top" id="nav" aria-label="Secciones"><div class="in"><a class="logo" href="#hola">Nina Gómez</a><button id="menu" aria-expanded="false" aria-controls="links">Menú</button><div class="links" id="links"><a href="#hoy">Cifras</a><a href="#camino">Experiencia</a><a href="#hago">Habilidades</a><a href="#logros">Casos</a><a href="#formacion">Formación</a><a href="#yo">Sobre mí</a></div><a class="btn" href="#contacto">Contacto</a></div></nav>
+<header class="band" id="hola"><div class="in">
+  <div><h1 aria-label="Nina Gómez"><span>Nina</span><em>Gómez</em></h1><p class="rol">Marketing Manager | Estrategia digital, equipos y clientes</p><p class="txt frase">Convierto tus posibilidades en decisiones.</p><div class="ac"><a class="btn lleno" id="pdf" href="nina-gomez-cv.pdf" download="Nina-Gomez-CV.pdf">Descargar CV</a><a class="btn" href="#contacto">Contactar</a></div><p id="aviso" role="status"></p></div>
+  <div id="foto"><img src="nina.jpg" alt="Nina Gómez sonriendo, con jersey azul de cuello alto" width="678" height="936"></div>
+</div></header>
+<section class="band" id="hoy"><div class="in">
+  <h2 class="oc">Cifras</h2>
+  <div class="n"><p><b>6</b>años en agencia, de consultora a directora</p><p><b>26,9x</b>de retorno en un mes, en una tienda de instrumentos musicales</p><p><b>−25 %</b>de coste por contacto en un mes, en el sector turismo</p><p><b>16 a 8</b>de posición media en Google en un año, junto al equipo de SEO</p></div>
+</div></section>
+<section class="band" id="camino"><div class="in">
+  <h2>Experiencia</h2>
+  <div id="via"></div>
+  <div id="paso" aria-live="polite"></div>
+</div></section>
+<section class="band" id="hago"><div class="in">
+  <h2>Habilidades</h2>
+  <div class="g" id="tar"></div>
+</div></section>
+<section class="band" id="logros"><div class="in">
+  <h2>Tres casos</h2>
+  <div class="g">
+    <article><b>+32 %</b><h3>Tienda de instrumentos musicales</h3><p><strong>Reto.</strong> Llegar al objetivo de ventas de noviembre de 2025.</p><p><strong>Qué hicimos.</strong> Dividimos el mes en tres fases, con Google y Meta Ads coordinados.</p><p><strong>Resultado.</strong> Un 32 % más de ventas de las previstas en la tienda principal.</p></article>
+    <article><b>51 a 13 %</b><h3>Empresa de transporte B2B</h3><p><strong>Reto.</strong> Recibía demasiados contactos de particulares.</p><p><strong>Qué hicimos.</strong> Clasificamos cada contacto por su búsqueda, añadimos palabras negativas y conectamos el CRM con Google Ads.</p><p><strong>Resultado.</strong> Del 51 al 13 % entre febrero y junio de 2026.</p></article>
+    <article><b>Top 1</b><h3>Entrenamiento personal</h3><p><strong>Reto.</strong> Ganar visibilidad en Google sin depender solo de anuncios.</p><p><strong>Qué hicimos.</strong> Trabajo de SEO y renovación de imágenes, precios y versión móvil de la web.</p><p><strong>Resultado.</strong> Primera posición para «entrenador personal» desde Barcelona, primer semestre de 2026.</p></article>
+  </div>
+  <p class="rev"><strong>Revolut en España.</strong> Formo parte del equipo que la agencia presenta en su caso sobre la entrada del banco en el mercado español. <a href="https://holdmin.com/realizamos-la-entrada-de-revolut-a-espana/" target="_blank" rel="noopener">Ver el caso</a></p>
+</div></section>
+<section class="band" id="formacion"><div class="in">
+  <h2>Formación</h2>
+  <div class="g">
+    <article><h3>Marketing y Publicidad</h3><p>Grado, UOC, 2021</p></article>
+    <article><h3>Asesoría de Imagen Personal</h3><p>Formación profesional</p></article>
+    <article><h3>Peluquería</h3><p>Formación profesional</p></article>
+  </div>
+</div></section>
+<section class="band" id="idiomas"><div class="in">
+  <h2>Idiomas</h2>
+  <dl><div><dt>Castellano</dt><dd>Nativo</dd></div><div><dt>Catalán</dt><dd>Avanzado</dd></div><div><dt>Inglés</dt><dd>B2</dd></div><div><dt>Japonés</dt><dd>Básico, A1</dd></div></dl>
+</div></section>
+<section class="band" id="yo"><div class="in">
+  <h2>Sobre mí</h2>
+  <div class="g">
+    <article><h3>Autora</h3><p>En 2025 publiqué «Diario de la chica ex invisible». Lo escribí, lo maqueté y lo autopubliqué. <a href="https://www.amazon.es/dp/B0FY65SC3Y" target="_blank" rel="noopener">Ver en Amazon</a></p></article>
+    <article><h3>Deporte</h3><p>Entreno en el gimnasio con regularidad. En el pasado participé en competiciones de CrossFit y krav maga. De esa etapa conservo la disciplina, la preparación por objetivos y la calma bajo presión.</p></article>
+    <article><h3>Voluntariado</h3><p>He colaborado en el comedor social de la parroquia El Caliu y con Degats, en el cuidado de gatos. Son dos experiencias que me han enseñado a organizarme con personas muy distintas.</p></article>
+    <article><h3>Videojuegos y streaming</h3><p>Abrí mi canal de Twitch en 2014 y después emití también en Kick. Conozco desde dentro cómo se crea contenido en directo y cómo se cuida una comunidad.</p></article>
+  </div>
+</div></section>
+<footer class="band" id="contacto"><div class="in"><h2>Contacto</h2><a class="mail" href="mailto:ninagobe@gmail.com">ninagobe@gmail.com</a><p>Barcelona. Escríbeme si quieres comentar un proyecto o una colaboración.</p></div></footer>
+<script>
+{
+const nv=document.getElementById('nav'),mn=document.getElementById('menu'),ab=v=>{nv.classList.toggle('ab',v);mn.setAttribute('aria-expanded',v);mn.textContent=v?'Cerrar':'Menú'};
+mn.onclick=()=>ab(!nv.classList.contains('ab'));document.getElementById('links').onclick=()=>ab(false);
+const $=i=>document.getElementById(i);
+const Y=[
+[2018,'Retail de lujo','Swatch Group, Apart y perfumerías San Remo','Venta y asesoramiento en relojería, joyería y perfumería de alta gama. En Apart fui Store Manager y llevé mi primer equipo.'],
+[2020,'Marketing Consultant','Hill Planet','Asesoré a startups, desarrollé planes de empresa y gestioné proyectos con el departamento de IT.'],
+[2023,'Marketing Team Leader','Hill Planet','Asumí el equipo de marketing digital. Trabajamos estrategias de redes, automatizaciones y campañas en LinkedIn y Meta.'],
+[2024,'Team Manager','Holdmin','Coordiné al equipo, los proyectos y la relación con los clientes, con análisis de métricas e informes de rendimiento.'],
+[2025,'Directora de Expansión y Cultura','Holdmin, hasta la actualidad','Dirijo la estrategia digital y el equipo que la ejecuta. En el área de cultura participo en la selección y la formación, y diseñé el proceso de evaluación trimestral.']];
+Y.forEach((d,i)=>{const b=document.createElement('button');b.id='y'+i;b.textContent=d[0];b.onclick=()=>ver(i);$('via').append(b)});
+$('paso').innerHTML='<b id="a"></b><div class="t"><h3 id="r"></h3><span class="c" id="e"></span><p id="x"></p></div><div class="f"><button id="ant" aria-label="Año anterior">←</button><button id="sig" aria-label="Año siguiente">→</button></div>';
+let n=0;
+function ver(i){n=(i+Y.length)%Y.length;Y.forEach((_,j)=>$('y'+j).setAttribute('aria-pressed',j===n));['a','r','e','x'].forEach((k,j)=>$(k).textContent=Y[n][j])}
+$('ant').onclick=()=>ver(n-1);$('sig').onclick=()=>ver(n+1);ver(4);
+const H=[
+['Estrategia y growth','Defino objetivos, canales y reparto de presupuesto para captar más y mejor.',['Plan anual','Presupuesto','Adquisición']],
+['SEO y SEM','Investigación de palabras clave, campañas de búsqueda y compra, y mejora técnica y de contenidos.',['Google Ads','Meta Ads','Merchant Center','Search Console','SE Ranking']],
+['Analítica','Interpreto los datos con el cliente y los convierto en decisiones de inversión.',['GA4','Looker Studio','KPIs']],
+['Equipos, clientes y agencias','Selección, evaluación trimestral, relación con el cliente y coordinación de proveedores.',['One to one','Onboarding','Gestión de cuentas']],
+['IA aplicada','Integro la inteligencia artificial en informes, contenidos, creatividades y automatización.',['Claude','ChatGPT','Gemini']],
+['CRM y gestión web','Secuencias de email, trazabilidad del contacto y administración de páginas y tiendas.',['Zoho','Klaviyo','HubSpot','WordPress','Shopify','PrestaShop']]];
+$('tar').innerHTML=H.map(h=>`<article><h3>${h[0]}</h3><p>${h[1]}</p><small>${h[2].join(', ')}</small></article>`).join('');
+if(window.claude?.use)(async()=>{const b=$('pdf');b.hidden=true;const d=await window.claude.use('downloads');if(!d)return;b.hidden=false;
+b.onclick=async e=>{e.preventDefault();try{const r=await fetch('nina-gomez-cv.pdf');if(!r.ok)throw 0;await d.save({filename:'Nina-Gomez-CV.pdf',data:await r.blob()})}catch(e){$('aviso').textContent='No se ha descargado. Escríbeme a ninagobe@gmail.com y te lo envío.'}}})();
+}
+</script>
+</body>
+</html>
