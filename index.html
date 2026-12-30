@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Nina Gómez, CV</title>
-<meta name="description" content="Nina Gómez, Marketing Manager en Barcelona. Estrategia digital, SEO, datos e IA aplicada al marketing.">
+<meta name="description" content="Nina Gómez, Directora de Expansión y Cultura en Holdmin, Barcelona. Lidero un equipo de entre 7 y 16 personas. Estrategia digital, datos de venta e IA.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400..600&family=Instrument+Serif:ital@1&display=swap">
 <style>
@@ -68,7 +68,7 @@ nav .btn{justify-self:end;min-height:44px;padding:0 20px;font-size:15px}
 #libro h2{font:italic 400 clamp(52px,9vw,116px)/.9 var(--i);letter-spacing:-.03em}#libro .et{margin-bottom:20px}#libro p{color:#e3d6d4}#libro .btn{margin-top:24px}
 #yo .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 40px;margin-top:clamp(32px,4.5vw,56px)}
 #yo article{border-top:1px solid var(--line);padding-top:20px}#yo article p{margin-top:10px;color:var(--soft)}
-#contacto{background:var(--pan)}#contacto a.mail{display:inline-block;color:var(--ink);font-size:clamp(27px,6vw,82px);line-height:1.1;letter-spacing:-.055em;text-decoration:none;margin-top:22px;border-bottom:1px solid var(--line);transition:border-color .25s,color .25s}#contacto a.mail:hover{color:var(--sand);border-color:var(--sand)}#contacto p{margin-top:26px;color:var(--soft)}
+#contacto{background:var(--pan)}#contacto a.mail{display:inline-block;color:var(--ink);font-size:clamp(27px,6vw,82px);line-height:1.1;letter-spacing:-.055em;text-decoration:none;margin-top:22px;border-bottom:1px solid var(--line);transition:border-color .25s,color .25s}#contacto a.mail:hover{color:var(--sand);border-color:var(--sand)}#contacto p{margin-top:26px;color:var(--soft)}#contacto .lleno:not(:hover){color:#1a0f0a}
 @media(max-width:1000px){#logros .g,#hoy .d{grid-template-columns:repeat(2,minmax(0,1fr))}
 nav.top .in{grid-template-columns:1fr auto}#menu{display:block}nav .btn{display:none}nav .links{display:none;grid-column:1/-1;flex-direction:column;padding:4px 0 22px}nav.ab .links{display:flex}nav .links a{font-size:27px;letter-spacing:-.04em;padding:8px 0}nav .links a::after{display:none}}
 @media(max-width:700px){#hola .in{grid-template-columns:minmax(0,1fr)}#foto{grid-row:1;aspect-ratio:1/1.08}#hola h1{margin:-.62em 0 0;}#hago .g,#libro .in,#yo .g,#idiomas .in,#formacion .in,#formacion .g{grid-template-columns:minmax(0,1fr)}#idiomas dl{grid-template-columns:repeat(2,minmax(0,1fr))}#caja{border-left:0;padding:0;min-height:200px;justify-content:flex-start}#tabs button{min-height:54px}#paso{grid-template-columns:minmax(0,1fr) auto}#paso .t{grid-column:1/-1;grid-row:2}#logros b{margin-bottom:18px}}
@@ -95,18 +95,35 @@ h2{font:italic 400 clamp(44px,5.6vw,72px)/1 var(--i);letter-spacing:-.025em}
 #hoy .n b{font-size:clamp(58px,6.4vw,86px)}#logros b{font-size:clamp(54px,5.4vw,72px)}#paso b{font-size:clamp(72px,9.5vw,128px)}
 #contacto a.mail{font-size:clamp(25px,4.6vw,58px);letter-spacing:-.045em}
 @media(max-width:700px){#hoy .n b{font-size:56px}}
+#hola .frase{margin-bottom:18px}#hola .eq{font-size:clamp(18px,1.6vw,21px);letter-spacing:-.015em;margin-bottom:28px}
+#enlaces,#datos{background:var(--bg);border-top:1px solid var(--line)}#enlaces{padding-block:clamp(36px,4.5vw,60px)}#enlaces h2{font-size:clamp(32px,3.4vw,44px)}
+#enlaces .g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 28px;margin-top:28px}#enlaces a{border-top:1px solid var(--line);padding:16px 0 6px;color:var(--ink);text-decoration:none;transition:border-color .25s}#enlaces a:hover{border-color:var(--sand)}#enlaces a>*{display:block}#enlaces small{color:var(--sand);font-size:14.5px}#enlaces strong{font-weight:400;font-size:18px;line-height:1.3;letter-spacing:-.02em;margin:6px 0}#enlaces span{color:var(--soft);font-size:15.5px}
+#datos .t{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 60px;margin-top:clamp(28px,4vw,48px)}#datos p{font-size:clamp(17.5px,1.6vw,20px);line-height:1.55}
+#yo .g{grid-template-columns:repeat(3,minmax(0,1fr))}#formacion .g{grid-template-columns:minmax(0,1fr)}#formacion .fp{font-size:15px}
+@media(max-width:1000px){#enlaces .g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){#datos .t,#yo .g{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){#enlaces .g{grid-template-columns:minmax(0,1fr);gap:14px}}
+@media(max-width:374px){#hoy .n b{font-size:44px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<nav class="top" id="nav" aria-label="Secciones"><div class="in"><a class="logo" href="#hola">Nina Gómez</a><button id="menu" aria-expanded="false" aria-controls="links">Menú</button><div class="links" id="links"><a href="#hoy">Cifras</a><a href="#camino">Experiencia</a><a href="#hago">Habilidades</a><a href="#logros">Casos</a><a href="#formacion">Formación</a><a href="#yo">Sobre mí</a></div><a class="btn" href="#contacto">Contacto</a></div></nav>
+<nav class="top" id="nav" aria-label="Secciones"><div class="in"><a class="logo" href="#hola">Nina Gómez</a><button id="menu" aria-expanded="false" aria-controls="links">Menú</button><div class="links" id="links"><a href="#hoy">Cifras</a><a href="#datos">Datos e IA</a><a href="#camino">Experiencia</a><a href="#hago">Habilidades</a><a href="#logros">Casos</a><a href="#formacion">Formación</a><a href="#yo">Sobre mí</a></div><a class="btn" href="#contacto">Contacto</a></div></nav>
 <header class="band" id="hola"><div class="in">
-  <div><h1 aria-label="Nina Gómez"><span>Nina</span><em>Gómez</em></h1><p class="rol">Marketing Manager | Estrategia digital, equipos y clientes</p><p class="txt frase">Convierto tus posibilidades en decisiones.</p><div class="ac"><a class="btn lleno" id="pdf" href="nina-gomez-cv.pdf" download="Nina-Gomez-CV.pdf">Descargar CV</a><a class="btn" href="#contacto">Contactar</a><a class="btn" href="https://www.linkedin.com/in/ninagomez/" target="_blank" rel="noopener">LinkedIn</a></div><p id="aviso" role="status"></p></div>
-  <div id="foto"><img src="nina.jpg" alt="Nina Gómez sonriendo, con jersey azul de cuello alto" width="678" height="936"></div>
+  <div><h1 aria-label="Nina Gómez"><span>Nina</span><em>Gómez</em></h1><p class="rol">Directora de Expansión y Cultura | Estrategia digital, equipos y clientes</p><p class="txt frase">Convierto tus posibilidades en decisiones.</p><p class="eq">Lidero un equipo de entre 7 y 16 personas.</p><div class="ac"><a class="btn lleno" id="pdf" href="nina-gomez-cv.pdf" download="Nina-Gomez-CV.pdf">Descargar CV</a><a class="btn" href="https://calendar.app.google/2wuPKqfQvdJEDYm89" target="_blank" rel="noopener">Reservar llamada</a><a class="btn" href="#contacto">Contactar</a><a class="btn" href="https://www.linkedin.com/in/ninagomez/" target="_blank" rel="noopener">LinkedIn</a></div><p id="aviso" role="status"></p></div>
+  <div id="foto"><img src="nina.jpg" alt="Nina Gómez sonriendo, con americana gris" width="678" height="936"></div>
 </div></header>
+<section class="band" id="enlaces"><div class="in">
+  <h2>Enlaces de interés</h2>
+  <div class="g"><a href="https://www.instagram.com/p/DT2IBfVAfVn/" target="_blank" rel="noopener"><small>Instagram</small><strong>Empresas de Vanguardia</strong><span>Holdmin, aliado estratégico</span></a><a href="https://www.youtube.com/watch?v=NRonOduSnLo" target="_blank" rel="noopener"><small>YouTube</small><strong>Entrevista a Márcio Marcos</strong><span>Holdmin Magazine</span></a><a href="https://www.murcia.com/empresas/noticias/2025/02/19-holdmin--reconocida-como-la-agencia-de-marketing-global-mas-premiada-en-2024.asp" target="_blank" rel="noopener"><small>Prensa</small><strong>Holdmin, agencia de marketing global más premiada en 2024</strong><span>Premio de la agencia. Murcia.com</span></a><a href="https://www.amazon.es/dp/B0GP6JTC5T" target="_blank" rel="noopener"><small>Amazon</small><strong>Diario de la chica ex invisible</strong><span>Mi libro</span></a></div>
+</div></section>
 <section class="band" id="hoy"><div class="in">
   <h2 class="oc">Cifras</h2>
-  <div class="n"><p><b>6</b>años en agencia, de consultora a directora</p><p><b>26,9x</b>de retorno en un mes, en una tienda de instrumentos musicales</p><p><b>−25 %</b>de coste por contacto en un mes, en el sector turismo</p><p><b>16 a 8</b>de posición media en Google en un año, junto al equipo de SEO</p></div>
+  <div class="n"><p><b>6</b>años en agencia, de consultora a directora</p><p><b>26,9 €</b>de ventas por cada euro invertido en anuncios, en un mes, en una tienda de instrumentos musicales</p><p><b>−25 %</b>de coste por contacto en un mes, en el sector turismo</p><p><b>16 a 8</b>en Google: el puesto medio subió de la segunda página a la primera en un año, junto al equipo de SEO</p></div>
+</div></section>
+<section class="band" id="datos"><div class="in">
+  <h2>De clic a venta: datos e IA</h2>
+  <div class="t"><p>Lidero un equipo de entre 7 y 16 personas. Diseño dashboards de trazabilidad que conectan Google Ads y Meta Ads con Zoho CRM para saber qué campaña generó cada lead y si acabó en venta.</p><p>Ahora los construyo con Claude conectado vía MCP a GA4 y a las plataformas publicitarias. Así consulto datos en tiempo real, detecto qué está funcionando y decido presupuesto con ventas reales y atribución de último clic, no solo con clics.</p></div>
 </div></section>
 <section class="band" id="camino"><div class="in">
   <h2>Experiencia</h2>
@@ -121,7 +138,7 @@ h2{font:italic 400 clamp(44px,5.6vw,72px)/1 var(--i);letter-spacing:-.025em}
   <h2>Tres casos</h2>
   <div class="g">
     <article><b>+32 %</b><h3>Tienda de instrumentos musicales</h3><p><strong>Reto.</strong> Llegar al objetivo de ventas de noviembre de 2025.</p><p><strong>Qué hicimos.</strong> Dividimos el mes en tres fases, con Google y Meta Ads coordinados.</p><p><strong>Resultado.</strong> Un 32 % más de ventas de las previstas en la tienda principal.</p></article>
-    <article><b>51 a 13 %</b><h3>Empresa de transporte B2B</h3><p><strong>Reto.</strong> Recibía demasiados contactos de particulares.</p><p><strong>Qué hicimos.</strong> Clasificamos cada contacto por su búsqueda, añadimos palabras negativas y conectamos el CRM con Google Ads.</p><p><strong>Resultado.</strong> Del 51 al 13 % entre febrero y junio de 2026.</p></article>
+    <article><b>51 a 13 %</b><h3>Empresa de transporte B2B</h3><p><strong>Reto.</strong> Recibía demasiados contactos de particulares.</p><p><strong>Qué hicimos.</strong> Clasificamos cada contacto por su búsqueda, añadimos palabras negativas y conectamos el CRM con Google Ads.</p><p><strong>Resultado.</strong> Los contactos no cualificados bajaron del 51 al 13 % entre febrero y junio de 2026.</p></article>
     <article><b>Top 1</b><h3>Entrenamiento personal</h3><p><strong>Reto.</strong> Ganar visibilidad en Google sin depender solo de anuncios.</p><p><strong>Qué hicimos.</strong> Trabajo de SEO y renovación de imágenes, precios y versión móvil de la web.</p><p><strong>Resultado.</strong> Primera posición para «entrenador personal» desde Barcelona, primer semestre de 2026.</p></article>
   </div>
   <p class="rev"><strong>Revolut en España.</strong> Formo parte del equipo que la agencia presenta en su caso sobre la entrada del banco en el mercado español. <a href="https://holdmin.com/realizamos-la-entrada-de-revolut-a-espana/" target="_blank" rel="noopener">Ver el caso</a></p>
@@ -129,9 +146,7 @@ h2{font:italic 400 clamp(44px,5.6vw,72px)/1 var(--i);letter-spacing:-.025em}
 <section class="band" id="formacion"><div class="in">
   <h2>Formación</h2>
   <div class="g">
-    <article><h3>Marketing y Publicidad</h3><p>Grado, UOC, 2021</p></article>
-    <article><h3>Asesoría de Imagen Personal</h3><p>Formación profesional</p></article>
-    <article><h3>Peluquería</h3><p>Formación profesional</p></article>
+    <article><h3>Marketing y Publicidad</h3><p>Grado, UOC, 2021</p><p class="fp">También: Asesoría de Imagen Personal y Peluquería, formación profesional.</p></article>
   </div>
 </div></section>
 <section class="band" id="idiomas"><div class="in">
@@ -141,13 +156,12 @@ h2{font:italic 400 clamp(44px,5.6vw,72px)/1 var(--i);letter-spacing:-.025em}
 <section class="band" id="yo"><div class="in">
   <h2>Sobre mí</h2>
   <div class="g">
-    <article><h3>Autora</h3><p>En 2025 publiqué «Diario de la chica ex invisible». Lo escribí, lo maqueté y lo autopubliqué. <a href="https://www.amazon.es/dp/B0FY65SC3Y" target="_blank" rel="noopener">Ver en Amazon</a></p></article>
-    <article><h3>Deporte</h3><p>Entreno en el gimnasio con regularidad. En el pasado participé en competiciones de CrossFit y krav maga. De esa etapa conservo la disciplina, la preparación por objetivos y la calma bajo presión.</p></article>
+    <article><h3>Autora</h3><p>En 2025 publiqué «Diario de la chica ex invisible». Lo escribí, lo maqueté y lo autopubliqué. <a href="https://www.amazon.es/dp/B0GP6JTC5T" target="_blank" rel="noopener">Ver en Amazon</a></p></article>
+    <article><h3>Deporte</h3><p>Entreno con regularidad.</p></article>
     <article><h3>Voluntariado</h3><p>He colaborado en el comedor social de la parroquia El Caliu y con Degats, en el cuidado de gatos. Son dos experiencias que me han enseñado a organizarme con personas muy distintas.</p></article>
-    <article><h3>Videojuegos y streaming</h3><p>Abrí mi canal de Twitch en 2014 y después emití también en Kick. Conozco desde dentro cómo se crea contenido en directo y cómo se cuida una comunidad.</p></article>
   </div>
 </div></section>
-<footer class="band" id="contacto"><div class="in"><h2>Contacto</h2><a class="mail" href="mailto:ninagobe@gmail.com">ninagobe@gmail.com</a><p>Barcelona. Escríbeme si quieres comentar un proyecto o una colaboración.</p><p><a class="btn" href="https://www.linkedin.com/in/ninagomez/" target="_blank" rel="noopener">LinkedIn</a></p></div></footer>
+<footer class="band" id="contacto"><div class="in"><h2>Contacto</h2><a class="mail" href="mailto:ninagobe@gmail.com">ninagobe@gmail.com</a><p>Barcelona. Escríbeme si quieres comentar un proyecto o una colaboración.</p><p class="ac"><a class="btn lleno" href="https://calendar.app.google/2wuPKqfQvdJEDYm89" target="_blank" rel="noopener">Reservar llamada</a><a class="btn" href="https://www.linkedin.com/in/ninagomez/" target="_blank" rel="noopener">LinkedIn</a></p></div></footer>
 <script>
 {
 const nv=document.getElementById('nav'),mn=document.getElementById('menu'),ab=v=>{nv.classList.toggle('ab',v);mn.setAttribute('aria-expanded',v);mn.textContent=v?'Cerrar':'Menú'};
@@ -158,7 +172,7 @@ const Y=[
 [2020,'Marketing Consultant','Hill Planet','Asesoré a startups, desarrollé planes de empresa y gestioné proyectos con el departamento de IT.'],
 [2023,'Marketing Team Leader','Hill Planet','Asumí el equipo de marketing digital. Trabajamos estrategias de redes, automatizaciones y campañas en LinkedIn y Meta.'],
 [2024,'Team Manager','Holdmin','Coordiné al equipo, los proyectos y la relación con los clientes, con análisis de métricas e informes de rendimiento.'],
-[2025,'Directora de Expansión y Cultura','Holdmin, hasta la actualidad','Dirijo la estrategia digital y el equipo que la ejecuta. En el área de cultura participo en la selección y la formación, y diseñé el proceso de evaluación trimestral.']];
+[2025,'Directora de Expansión y Cultura','Holdmin, hasta la actualidad','Como directora defino la estrategia, reparto el presupuesto y trato directamente con los clientes. También participo en la selección, la formación y la evaluación del equipo que ejecuta las campañas.']];
 Y.forEach((d,i)=>{const b=document.createElement('button');b.id='y'+i;b.textContent=d[0];b.onclick=()=>ver(i);$('via').append(b)});
 $('paso').innerHTML='<b id="a"></b><div class="t"><h3 id="r"></h3><span class="c" id="e"></span><p id="x"></p></div><div class="f"><button id="ant" aria-label="Año anterior">←</button><button id="sig" aria-label="Año siguiente">→</button></div>';
 let n=0;
@@ -167,10 +181,10 @@ $('ant').onclick=()=>ver(n-1);$('sig').onclick=()=>ver(n+1);ver(4);
 const H=[
 ['Estrategia y growth','Defino objetivos, canales y reparto de presupuesto para captar más y mejor.',['Plan anual','Presupuesto','Adquisición']],
 ['SEO y SEM','Investigación de palabras clave, campañas de búsqueda y compra, y mejora técnica y de contenidos.',['Google Ads','Meta Ads','Merchant Center','Search Console','SE Ranking']],
-['Analítica','Interpreto los datos con el cliente y los convierto en decisiones de inversión.',['GA4','Looker Studio','KPIs']],
+['Analítica','Interpreto los datos con el cliente y los convierto en decisiones de inversión.',['GA4','KPIs']],
 ['Equipos, clientes y agencias','Selección, evaluación trimestral, relación con el cliente y coordinación de proveedores.',['One to one','Onboarding','Gestión de cuentas']],
-['IA aplicada','Integro la inteligencia artificial en informes, contenidos, creatividades y automatización.',['Claude','ChatGPT','Gemini']],
-['CRM y gestión web','Secuencias de email, trazabilidad del contacto y administración de páginas y tiendas.',['Zoho','Klaviyo','HubSpot','WordPress','Shopify','PrestaShop']]];
+['IA aplicada','Integro la inteligencia artificial en informes, contenidos, creatividades y automatización.',['Claude con MCP','Higgsfield para creatividades y vídeo','ChatGPT','Gemini']],
+['CRM y gestión web','Secuencias de email, trazabilidad del contacto y administración de páginas y tiendas.',['Zoho CRM','Klaviyo','HubSpot','WordPress','Shopify','PrestaShop']]];
 $('tar').innerHTML=H.map(h=>`<article><h3>${h[0]}</h3><p>${h[1]}</p><small>${h[2].join(', ')}</small></article>`).join('');
 if(window.claude?.use)(async()=>{const b=$('pdf');b.hidden=true;const d=await window.claude.use('downloads');if(!d)return;b.hidden=false;
 b.onclick=async e=>{e.preventDefault();try{const r=await fetch('nina-gomez-cv.pdf');if(!r.ok)throw 0;await d.save({filename:'Nina-Gomez-CV.pdf',data:await r.blob()})}catch(e){$('aviso').textContent='No se ha descargado. Escríbeme a ninagobe@gmail.com y te lo envío.'}}})();
