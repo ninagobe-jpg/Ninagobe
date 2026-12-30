@@ -75,7 +75,7 @@ nav.top .in{grid-template-columns:1fr auto}#menu{display:block}nav .btn{display:
 @media(max-width:560px){#logros .g,#hoy .d,#hoy .n{grid-template-columns:minmax(0,1fr)}#hoy .n p{display:grid;grid-template-columns:104px minmax(0,1fr);align-items:center;max-width:none}#hoy .n b{margin:0;font-size:80px}}
 #foto{max-width:360px;width:100%;justify-self:end}
 #hola .in{align-items:center}#hola h1{font-size:clamp(68px,10.5vw,136px);margin-right:0}#hola .txt{font-size:clamp(18px,1.8vw,21px);max-width:34ch;color:var(--ink)}
-.ac{display:flex;flex-wrap:wrap;gap:12px}.lleno{background:var(--sand);color:#1a0f0a;border-color:var(--sand);font-weight:500}[hidden]{display:none!important}#aviso{color:var(--soft);margin-top:12px}
+.ac{display:flex;flex-wrap:wrap;gap:12px}.lleno{background:var(--sand);color:#1a0f0a;border-color:var(--sand);font-weight:500}[hidden]{display:none!important}
 .oc{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .band{padding-block:clamp(48px,7vw,96px)}h2{font-size:clamp(32px,4.2vw,52px)}
 #hoy,#camino,#logros,#hago,#formacion,#idiomas,#yo{background:var(--bg);border-top:1px solid var(--line)}#idiomas{border:0;padding-top:0}
@@ -103,6 +103,7 @@ h2{font:italic 400 clamp(44px,5.6vw,72px)/1 var(--i);letter-spacing:-.025em}
 @media(max-width:1000px){#enlaces .g{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){#datos .t,#yo .g{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){#enlaces .g{grid-template-columns:minmax(0,1fr);gap:14px}}
+@media(max-width:420px){#hola .ac{gap:6px}#hola .ac .btn{padding:0 12px;font-size:15px}}
 @media(max-width:374px){#hoy .n b{font-size:44px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -110,7 +111,7 @@ h2{font:italic 400 clamp(44px,5.6vw,72px)/1 var(--i);letter-spacing:-.025em}
 <body>
 <nav class="top" id="nav" aria-label="Secciones"><div class="in"><a class="logo" href="#hola">Nina Gómez</a><button id="menu" aria-expanded="false" aria-controls="links">Menú</button><div class="links" id="links"><a href="#hoy">Cifras</a><a href="#datos">Datos e IA</a><a href="#camino">Experiencia</a><a href="#hago">Habilidades</a><a href="#logros">Casos</a><a href="#formacion">Formación</a><a href="#yo">Sobre mí</a></div><a class="btn" href="#contacto">Contacto</a></div></nav>
 <header class="band" id="hola"><div class="in">
-  <div><h1 aria-label="Nina Gómez"><span>Nina</span><em>Gómez</em></h1><p class="rol">Directora de Expansión y Cultura | Estrategia digital, equipos y clientes</p><p class="txt frase">Convierto tus posibilidades en decisiones.</p><p class="eq">Lidero un equipo de entre 7 y 16 personas.</p><div class="ac"><a class="btn lleno" id="pdf" href="nina-gomez-cv.pdf" download="Nina-Gomez-CV.pdf">Descargar CV</a><a class="btn" href="https://calendar.app.google/2wuPKqfQvdJEDYm89" target="_blank" rel="noopener">Reservar llamada</a><a class="btn" href="#contacto">Contactar</a><a class="btn" href="https://www.linkedin.com/in/ninagomez/" target="_blank" rel="noopener">LinkedIn</a></div><p id="aviso" role="status"></p></div>
+  <div><h1 aria-label="Nina Gómez"><span>Nina</span><em>Gómez</em></h1><p class="rol">Directora de Expansión y Cultura | Estrategia digital, equipos y clientes</p><p class="txt frase">Convierto tus posibilidades en decisiones.</p><p class="eq">Lidero un equipo de entre 7 y 16 personas.</p><div class="ac"><a class="btn lleno" href="https://calendar.app.google/2wuPKqfQvdJEDYm89" target="_blank" rel="noopener">Reservar llamada</a><a class="btn" href="https://www.linkedin.com/in/ninagomez/" target="_blank" rel="noopener">LinkedIn</a></div></div>
   <div id="foto"><img src="nina.jpg" alt="Nina Gómez sonriendo, con americana gris" width="678" height="936"></div>
 </div></header>
 <section class="band" id="enlaces"><div class="in">
@@ -186,8 +187,7 @@ const H=[
 ['IA aplicada','Integro la inteligencia artificial en informes, contenidos, creatividades y automatización.',['Claude con MCP','Higgsfield para creatividades y vídeo','ChatGPT','Gemini']],
 ['CRM y gestión web','Secuencias de email, trazabilidad del contacto y administración de páginas y tiendas.',['Zoho CRM','Klaviyo','HubSpot','WordPress','Shopify','PrestaShop']]];
 $('tar').innerHTML=H.map(h=>`<article><h3>${h[0]}</h3><p>${h[1]}</p><small>${h[2].join(', ')}</small></article>`).join('');
-if(window.claude?.use)(async()=>{const b=$('pdf');b.hidden=true;const d=await window.claude.use('downloads');if(!d)return;b.hidden=false;
-b.onclick=async e=>{e.preventDefault();try{const r=await fetch('nina-gomez-cv.pdf');if(!r.ok)throw 0;await d.save({filename:'Nina-Gomez-CV.pdf',data:await r.blob()})}catch(e){$('aviso').textContent='No se ha descargado. Escríbeme a ninagobe@gmail.com y te lo envío.'}}})();
+
 }
 </script>
 </body>
